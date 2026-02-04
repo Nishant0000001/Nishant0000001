@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>Full-stack web applications using React, Node.js, Express, PostgreSQL<br><br>👯 I’m looking to collaborate on<br>Beginner-friendly full-stack and open-source projects<br><br>🤝 I’m looking for help with<br>Backend scalability, system design basics, and deployment<br><br>🌱 I’m currently learning<br>Advanced Node.js, React hooks, SQL optimization, and DevOps basics<br><br>💬 Ask me about<br>React, Node.js, REST APIs, PostgreSQL, and DSA fundamentals<br><br>⚡ Fun fact<br>I learn best by building real projects, not just watching tutorials
+I’m an MCA student with hands-on experience in building full-stack web applications using React, Node.js, Express, and PostgreSQL. I enjoy working on backend logic, REST APIs, and database design. I’m continuously improving my problem-solving skills and learning modern development practices by building real-world projects.
 
 
 ## 🌐 Socials:
